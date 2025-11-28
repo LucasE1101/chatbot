@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Login - ChatBot Nexus</title>
+</head>
+<body>
+<div class="navbar">
+    <h2 id="titulo">ChatBot Nexus</h2>
+    <div>
+        <a href="sobre.html">Sobre</a>
+    </div>
+</div>
+
+<div class="login-container">
+    <h2 class="neon">Acesso ao Sistema</h2>
+
+    <input type="text" id="user" placeholder="Usuário">
+    <input type="password" id="password" placeholder="Senha">
+
+    <button onclick="registerUser()">Registrar</button>
+    <button onclick="loginUser()">Entrar</button>
+
+    <div id="chatbot-access" style="margin-top: 15px;"></div>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
